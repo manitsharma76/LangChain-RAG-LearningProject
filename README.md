@@ -1,11 +1,11 @@
 
-LangChain RAG Learning Project
+**LangChain RAG Learning Project**
 
 A learning project built while exploring LangChain, LangGraph, and Retrieval-Augmented Generation (RAG) using Python.
 
 The goal of this repository is to understand the core concepts behind modern LLM applications by implementing them step by step rather than treating them as a black box.
 
-Topics Covered
+**Topics Covered**
 
 * LangChain fundamentals
 * LangGraph basics
@@ -16,7 +16,7 @@ Topics Covered
 * Vector embeddings and retrieval
 * Document loading and text chunking
 
-Tech Stack
+**Tech Stack**
 
 * Python 3
 * LangChain
@@ -26,12 +26,12 @@ Tech Stack
 * GitHub Models API
 * python-dotenv
 
-Models Tested
+**Models Tested**
 
 * GPT-4o Mini
 * Microsoft Phi-4
 
-Learning Goals
+**Learning Goals**
 
 * Understand how LangChain communicates with LLMs.
 * Learn prompt invocation using ChatOpenAI.
@@ -39,7 +39,7 @@ Learning Goals
 * Compare responses from different language models.
 * Explore retrieval and document-based question answering.
 
-Notes
+**Notes**
 
 This repository is maintained as a learning project while studying LangChain and RAG concepts. It is intended to document the learning process and experiments with different models and components.
 
