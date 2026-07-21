@@ -27,8 +27,8 @@ def main():
     api_key=os.getenv("GITHUB_TOKEN_1"),
 
     temperature=0
-
 )
+    
     response= gpt.invoke("Say 'setup complete' in one word!")
     print(f"GPT response: {response.content}")
 
