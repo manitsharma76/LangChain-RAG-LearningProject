@@ -72,7 +72,7 @@ def test_llm():
 
 def create_kb():
 
-    splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=50)
+    splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=50, separators=["\n\n", "\n", " ", ""])
     doc = Document(
         page_content=KNOWLEDGE_BASE, metadata={"source": "langchain_knowledge_base.md"}
     )
